@@ -1,0 +1,2 @@
+# The current game uses Python standard-library Tkinter.
+# PyInstaller is installed by the Windows build workflow.
