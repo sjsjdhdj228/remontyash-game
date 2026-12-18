@@ -53,7 +53,7 @@ class Game:
   self.txt(550,458,"ПРОБЕЛ/J — удар   E/K — поддержка Лёх",13);self.txt(550,495,f"РЕКОРД: {self.best}",14,"#ffc96b",True)
  def box(self,x,y,a,b):self.c.create_rectangle(x,y,a,b,fill="#101b2d",outline="#31516e",width=2)
  def start(self):
-  self.level=0;self.score=0;self.lives=3;self.hp=100;self.x=130.;self.y=520.;self.face=1;self.cool=0;self.ally=0;self.inv=0;self.load();self.state="play"
+  self.level=0;self.score=0;self.lives=3;self.hp=100;self.x=130.;self.y=520.;self.face=1;self.cool=0;self.ally=0;self.inv=0;self.swing=0;self.load();self.state="play"
  def load(self):
   self.enemies=[];self.bullets=[];self.pickups=[]
   title,desc,n=LEVELS[self.level];self.dialogue=desc;self.dt=180
